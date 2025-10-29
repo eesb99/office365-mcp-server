@@ -139,7 +139,7 @@ These files exist locally but are **properly excluded** from version control:
 
 **YOU MUST ROTATE THE AZURE CLIENT SECRET:**
 
-The current Azure client secret (`VAu8Q~sS-62bgo51RG7hU2bME08I6ZHA-B4lUcAl`) was exposed during this security remediation session and should be considered **COMPROMISED**.
+The current Azure client secret (`[REDACTED]`) was exposed during this security remediation session and should be considered **COMPROMISED**.
 
 **Steps to Rotate:**
 1. Go to Azure Portal: https://portal.azure.com

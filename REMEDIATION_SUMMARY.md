@@ -88,7 +88,7 @@ if (!this.userId) throw new Error('OFFICE365_USER_EMAIL environment variable is 
 ```json
 // BEFORE (line 119):
 "AZURE_CLIENT_ID": "2edeca47-cd81-42f1-bc60-ea6586920f28",
-"AZURE_CLIENT_SECRET": "VAu8Q~sS-62bgo51RG7hU2bME08I6ZHA-B4lUcAl",
+"AZURE_CLIENT_SECRET": "[REDACTED]",
 
 // AFTER:
 "AZURE_CLIENT_ID": "your-azure-client-id-here",
@@ -249,7 +249,7 @@ All code files now:
 
 ⚠️ **ROTATE AZURE CLIENT SECRET IMMEDIATELY**
 
-The exposed client secret (`VAu8Q~sS-62bgo51RG7hU2bME08I6ZHA-B4lUcAl`) has been visible in this codebase and should be considered compromised.
+The exposed client secret (`[REDACTED]`) has been visible in this codebase and should be considered compromised.
 
 **Steps:**
 1. Go to Azure Portal → Azure Active Directory → App registrations

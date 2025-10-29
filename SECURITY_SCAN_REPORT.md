@@ -18,7 +18,7 @@
 | Credential Type | Value | Locations |
 |----------------|-------|-----------|
 | **Azure Client ID** | `2edeca47-cd81-42f1-bc60-ea6586920f28` | 11+ files |
-| **Azure Client Secret** | `VAu8Q~sS-62bgo51RG7hU2bME08I6ZHA-B4lUcAl` | 5 files |
+| **Azure Client Secret** | `[REDACTED - See remediation]` | 5 files |
 | **Azure Tenant ID** | `dd6e92ae-a64d-498c-a43b-61d1b30d6955` | 11+ files |
 | **User Email** | `sythian@unonutrition.com` | 1 file |
 
