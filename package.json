@@ -1,0 +1,21 @@
+{
+  "name": "office365-mcp-server",
+  "version": "2.0.0",
+  "description": "Office 365 MCP Server for Claude Code - Secure Microsoft Graph API integration with 45 tools",
+  "main": "office365-sdk.js",
+  "scripts": {
+    "test": "node tests/simple-test.js",
+    "start": "node office365-sdk.js"
+  },
+  "keywords": ["office365", "mcp", "microsoft-graph", "claude-code", "email", "calendar", "onedrive"],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@azure/msal-node": "^3.7.2",
+    "@microsoft/microsoft-graph-client": "^3.0.7",
+    "@microsoft/msgraph-sdk": "^1.0.0-preview.69",
+    "@modelcontextprotocol/sdk": "^1.20.2",
+    "zod": "^3.25.76"
+  }
+}
