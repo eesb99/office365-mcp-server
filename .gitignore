@@ -77,9 +77,23 @@ $RECYCLE.BIN/
 # ========================
 logs/
 *.log
+*.log.*
 npm-debug.log*
 yarn-debug.log*
 lerna-debug.log*
+pnpm-debug.log*
+
+# Application logs
+debug.log
+error.log
+access.log
+app.log
+server.log
+mcp-server.log
+
+# Dated log files
+*.log.2025*
+*.log.202*
 
 # Runtime data
 pids/
@@ -107,20 +121,43 @@ out/
 # ========================
 # Session and progress logs (may contain sensitive info)
 session-log.md
+session-log*.md
 progress.md
+progress*.md
 
-# Personal notes
+# Personal notes and development artifacts
 notes/
 scratchpad.md
+scratch/
+TODO.md
+NOTES.md
+dev-notes/
+.dev/
+
+# Testing and debugging artifacts
+test-output/
+test-data/
+debug-output/
+*.test.local.js
+*.debug.js
+test-credentials.json
+test-config.json
 
 # Backup files
 *.bak
 *.backup
 *.old
+*~
 
 # Temporary test files
 test-*.js
 temp-*.js
+tmp-*.js
+
+# Local development files
+local-*
+.local/
+my-*
 
 # ========================
 # Security
